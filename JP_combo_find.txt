@@ -1,0 +1,46 @@
+
+==================================================
+搜索时间: 2026-04-16 15:05:15
+模式: 1, 起手: 2MP, 有利帧: 4, 命中: 普通, 位置: board edge
+Max Super: 3, Max Drive: 6.0
+必须以哪一招收尾: 236236P
+最低结束有利帧: 无
+初始裂隙: 无
+排除招式: 无
+初始状态数: 1
+==================================================
+
+>> 最优连段（A*）:
+2MP > MPMK or 66 > (After drive rush) 6HK > 236HP > 5HP > 22PP > 236236P (~3731 damage, 1 super, 5.0 drive) [board edge]
+
+[Beam Search] 找到 35 条候选连段（输出前 30）:
+ 1. 2MP > MPMK or 66 > (After drive rush) 2HP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236HP > 236MP > 236236K (~5099 damage, 3 super, 6.0 drive) [board edge]
+ 2. 2MP > MPMK or 66 > (After drive rush) 2HP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236HP > 236LP > 236236K (~5057 damage, 3 super, 6.0 drive) [board edge]
+ 3. 2MP > MPMK or 66 > (After drive rush) 5MK > MPMK or 66 > (After drive rush) 5HK > 6HK > 236HP > 236MP > 236236K (~4929 damage, 3 super, 6.0 drive) [board edge]
+ 4. 2MP > MPMK or 66 > (After drive rush) 5MK > MPMK or 66 > (After drive rush) 5HK > 6HK > 236HP > 236LP > 236236K (~4887 damage, 3 super, 6.0 drive) [board edge]
+ 5. 2MP > MPMK or 66 > (After drive rush) 4MP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236HP > 236MP > 236236K (~4844 damage, 3 super, 6.0 drive) [board edge]
+ 6. 2MP > MPMK or 66 > (After drive rush) 4MP~MP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236HP > 236MP > 236236K (~4844 damage, 3 super, 6.0 drive) [board edge]
+ 7. 2MP > MPMK or 66 > (After drive rush) 4MP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236HP > 236LP > 236236K (~4802 damage, 3 super, 6.0 drive) [board edge]
+ 8. 2MP > MPMK or 66 > (After drive rush) 4MP~MP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236HP > 236LP > 236236K (~4802 damage, 3 super, 6.0 drive) [board edge]
+ 9. 2MP > 236PP > 22PP > 236236P (~3600 damage, 1 super, 4.0 drive) [board edge]
+10. 2MP > MPMK or 66 > (After drive rush) 6HK > 236HP > 22PP > 236236P (~3519 damage, 1 super, 5.0 drive) [board edge]
+11. 2MP > MPMK or 66 > (After drive rush) 6HK > 236HP > 5HP > 236236P (~3401 damage, 1 super, 3.0 drive) [board edge]
+12. 2MP > MPMK or 66 > (After drive rush) 6HK > 236MP > 5HP > 236236P (~3401 damage, 1 super, 3.0 drive) [board edge]
+13. 2MP > MPMK or 66 > (After drive rush) 6HK > 22PP > 236236P (~3225 damage, 1 super, 5.0 drive) [board edge]
+14. 2MP > 22PP > 236236P (~3200 damage, 1 super, 2.0 drive) [board edge]
+15. 2MP > MPMK or 66 > (After drive rush) 2HP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236236P (~3175 damage, 1 super, 6.0 drive) [board edge]
+16. 2MP > MPMK or 66 > (After drive rush) 2HP > 22PP > 236236P (~3140 damage, 1 super, 5.0 drive) [board edge]
+17. 2MP > MPMK or 66 > (After drive rush) 6HK > 236KK > 236236P (~3089 damage, 1 super, 5.0 drive) [board edge]
+18. 2MP > MPMK or 66 > (After drive rush) 6HK > 236PP > 236236P (~3089 damage, 1 super, 5.0 drive) [board edge]
+19. 2MP > MPMK or 66 > (After drive rush) 6HK > MPMK or 66 > (After drive rush) 5HP > 236236P (~3089 damage, 1 super, 6.0 drive) [board edge]
+20. 2MP > MPMK or 66 > (After drive rush) 5MK > MPMK or 66 > (After drive rush) 5HK > 6HK > 236236P (~3005 damage, 1 super, 6.0 drive) [board edge]
+21. 2MP > MPMK or 66 > (After drive rush) 2HP > 236KK > 236236P (~3004 damage, 1 super, 5.0 drive) [board edge]
+22. 2MP > MPMK or 66 > (After drive rush) 2HP > 236PP > 236236P (~3004 damage, 1 super, 5.0 drive) [board edge]
+23. 2MP > 236PP > 236236P (~3000 damage, 1 super, 2.0 drive) [board edge]
+24. 2MP > MPMK or 66 > (After drive rush) 2MP > 22PP > 236236P (~2970 damage, 1 super, 5.0 drive) [board edge]
+25. 2MP > MPMK or 66 > (After drive rush) 5MK > 22PP > 236236P (~2970 damage, 1 super, 5.0 drive) [board edge]
+26. 2MP > MPMK or 66 > (After drive rush) 4MP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236236P (~2920 damage, 1 super, 6.0 drive) [board edge]
+27. 2MP > MPMK or 66 > (After drive rush) 4MP~MP > MPMK or 66 > (After drive rush) 5HK > 6HK > 236236P (~2920 damage, 1 super, 6.0 drive) [board edge]
+28. 2MP > MPMK or 66 > (After drive rush) 4MP > 22PP > 236236P (~2885 damage, 1 super, 5.0 drive) [board edge]
+29. 2MP > MPMK or 66 > (After drive rush) 4MP~MP > 22PP > 236236P (~2885 damage, 1 super, 5.0 drive) [board edge]
+30. 2MP > MPMK or 66 > (After drive rush) 2MP > 236KK > 236236P (~2834 damage, 1 super, 5.0 drive) [board edge]

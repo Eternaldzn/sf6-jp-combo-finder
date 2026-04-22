@@ -1,0 +1,518 @@
+From,To,startup,Hit Adv,Conditions,Position
+(After drive rush) 2HP,214214P,25,-,Super Art Cancel,-
+(After drive rush) 2HP,214K,25,18,Special Cancel,-
+(After drive rush) 2HP,214KK,25,18,Special Cancel,-
+(After drive rush) 2HP,214PP~214HP,25,92,Special Cancel,-
+(After drive rush) 2HP,214P~214HP,25,58,Special Cancel,-
+(After drive rush) 2HP,214P~214LP/MP,25,-,Special Cancel,-
+(After drive rush) 2HP,22P,25,44,Special Cancel,-
+(After drive rush) 2HP,22PP,25,53,Special Cancel,-
+(After drive rush) 2HP,236236K,25,23,Super Art Cancel,-
+(After drive rush) 2HP,236236P,25,22,Super Art Cancel,-
+(After drive rush) 2HP,236HK,25,6,Special Cancel,-
+(After drive rush) 2HP,236HP,25,67,Special Cancel,-
+(After drive rush) 2HP,236KK,25,66,Special Cancel,-
+(After drive rush) 2HP,236LK,25,42,Special Cancel,-
+(After drive rush) 2HP,236LP,25,38,Special Cancel,-
+(After drive rush) 2HP,236MK,25,6,Special Cancel,-
+(After drive rush) 2HP,236MP,25,42,Special Cancel,-
+(After drive rush) 2HP,236PP,25,56,Special Cancel,-
+(After drive rush) 2HP,236[K],25,-,Special Cancel,-
+(After drive rush) 2HP,2LP,25,4,frame connect,-
+(After drive rush) 2HP,5LK,25,3,frame connect,-
+(After drive rush) 2HP,MPMK or 66,25,-,Drive Rush Cancel,-
+(After drive rush) 2LK,214P~214LP/MP,22,-,frame connect,-
+(After drive rush) 2LK,2LK,22,2,Chain Cancel,-
+(After drive rush) 2LK,2LP,22,4,Chain Cancel,-
+(After drive rush) 2LK,5LK,22,3,frame connect,-
+(After drive rush) 2LK,5LP,22,4,Chain Cancel,-
+(After drive rush) 2LP,214PP~214HP,20,92,Special Cancel,-
+(After drive rush) 2LP,214P~214HP,20,58,Special Cancel,-
+(After drive rush) 2LP,214P~214LP/MP,20,-,Special Cancel,-
+(After drive rush) 2LP,22PP,20,53,Special Cancel,-
+(After drive rush) 2LP,236236K,20,23,Super Art Cancel,-
+(After drive rush) 2LP,236236P,20,22,Super Art Cancel,-
+(After drive rush) 2LP,236LP,20,38,Special Cancel,-
+(After drive rush) 2LP,236MP,20,42,Special Cancel,-
+(After drive rush) 2LP,236PP,20,56,Special Cancel,-
+(After drive rush) 2LP,236[K],20,-,Special Cancel,-
+(After drive rush) 2LP,2LK,20,2,Chain Cancel,-
+(After drive rush) 2LP,2LP,20,4,Chain Cancel,-
+(After drive rush) 2LP,2MP,20,6,frame connect,-
+(After drive rush) 2LP,4MP,20,5,frame connect,-
+(After drive rush) 2LP,5LK,20,3,frame connect,-
+(After drive rush) 2LP,5LP,20,4,Chain Cancel,-
+(After drive rush) 2LP,5MK,20,3,frame connect,-
+(After drive rush) 2MK,214P~214LP/MP,25,-,frame connect,-
+(After drive rush) 2MK,2LK,25,2,frame connect,-
+(After drive rush) 2MK,2LP,25,4,frame connect,-
+(After drive rush) 2MK,2MP,25,6,frame connect,-
+(After drive rush) 2MK,5LK,25,3,frame connect,-
+(After drive rush) 2MK,5LP,25,4,frame connect,-
+(After drive rush) 2MP,214PP~214HP,23,92,Special Cancel,-
+(After drive rush) 2MP,214P~214HP,23,58,Special Cancel,-
+(After drive rush) 2MP,214P~214LP/MP,23,-,Special Cancel,-
+(After drive rush) 2MP,22P,23,44,Special Cancel,-
+(After drive rush) 2MP,22PP,23,53,Special Cancel,-
+(After drive rush) 2MP,236236K,23,23,Super Art Cancel,-
+(After drive rush) 2MP,236236P,23,22,Super Art Cancel,-
+(After drive rush) 2MP,236KK,23,66,Special Cancel,-
+(After drive rush) 2MP,236LK,23,42,Special Cancel,-
+(After drive rush) 2MP,236LP,23,38,Special Cancel,-
+(After drive rush) 2MP,236MP,23,42,Special Cancel,-
+(After drive rush) 2MP,236PP,23,56,Special Cancel,-
+(After drive rush) 2MP,236[K],23,-,Special Cancel,-
+(After drive rush) 2MP,2HK,23,27,frame connect,-
+(After drive rush) 2MP,2HP,23,1,frame connect,-
+(After drive rush) 2MP,2LK,23,2,frame connect,-
+(After drive rush) 2MP,2LP,23,4,frame connect,-
+(After drive rush) 2MP,2MK,23,3,frame connect,-
+(After drive rush) 2MP,2MP,23,6,frame connect,-
+(After drive rush) 2MP,4MP,23,5,frame connect,-
+(After drive rush) 2MP,4MP~MP,23,3,frame connect,-
+(After drive rush) 2MP,5LK,23,3,frame connect,-
+(After drive rush) 2MP,5LP,23,4,frame connect,-
+(After drive rush) 2MP,5MK,23,3,frame connect,-
+(After drive rush) 2MP,MPMK or 66,23,-,Drive Rush Cancel,-
+(After drive rush) 4MP,214PP~214HP,24,92,Special Cancel,-
+(After drive rush) 4MP,214P~214HP,24,58,Special Cancel,-
+(After drive rush) 4MP,214P~214LP/MP,24,-,Special Cancel,-
+(After drive rush) 4MP,22P,24,44,Special Cancel,-
+(After drive rush) 4MP,22PP,24,53,Special Cancel,-
+(After drive rush) 4MP,236236K,24,23,Super Art Cancel,-
+(After drive rush) 4MP,236236P,24,22,Super Art Cancel,-
+(After drive rush) 4MP,236HK,24,6,Special Cancel,-
+(After drive rush) 4MP,236KK,24,66,Special Cancel,-
+(After drive rush) 4MP,236LK,24,42,Special Cancel,-
+(After drive rush) 4MP,236LP,24,38,Special Cancel,-
+(After drive rush) 4MP,236MK,24,6,Special Cancel,-
+(After drive rush) 4MP,236MP,24,42,Special Cancel,-
+(After drive rush) 4MP,236PP,24,56,Special Cancel,-
+(After drive rush) 4MP,236[K],24,-,Special Cancel,-
+(After drive rush) 4MP,2HP,24,1,frame connect,-
+(After drive rush) 4MP,2LK,24,2,frame connect,-
+(After drive rush) 4MP,2LP,24,4,frame connect,-
+(After drive rush) 4MP,2MK,24,3,frame connect,-
+(After drive rush) 4MP,2MP,24,6,frame connect,-
+(After drive rush) 4MP,4MP,24,5,frame connect,-
+(After drive rush) 4MP,5LK,24,3,frame connect,-
+(After drive rush) 4MP,5LP,24,4,frame connect,-
+(After drive rush) 4MP,5MK,24,3,frame connect,-
+(After drive rush) 4MP,MPMK or 66,24,-,Drive Rush Cancel,-
+(After drive rush) 4MP~MP,214PP~214HP,26,92,Special Cancel,-
+(After drive rush) 4MP~MP,214P~214HP,26,58,Special Cancel,-
+(After drive rush) 4MP~MP,214P~214LP/MP,26,-,Special Cancel,-
+(After drive rush) 4MP~MP,22P,26,44,Special Cancel,-
+(After drive rush) 4MP~MP,22PP,26,53,Special Cancel,-
+(After drive rush) 4MP~MP,236236K,26,23,Super Art Cancel,-
+(After drive rush) 4MP~MP,236236P,26,22,Super Art Cancel,-
+(After drive rush) 4MP~MP,236KK,26,66,Special Cancel,-
+(After drive rush) 4MP~MP,236LK,26,42,Special Cancel,-
+(After drive rush) 4MP~MP,236LP,26,38,Special Cancel,-
+(After drive rush) 4MP~MP,236MP,26,42,Special Cancel,-
+(After drive rush) 4MP~MP,236PP,26,56,Special Cancel,-
+(After drive rush) 4MP~MP,236[K],26,-,Special Cancel,-
+(After drive rush) 4MP~MP,MPMK or 66,26,-,Drive Rush Cancel,-
+(After drive rush) 5HK,214P~214LP/MP,28,-,frame connect,-
+(After drive rush) 5HK,236236P,28,22,frame connect,-
+(After drive rush) 5HK,2HK,28,27,frame connect,-
+(After drive rush) 5HK,2HP,28,1,frame connect,-
+(After drive rush) 5HK,2LK,28,2,frame connect,-
+(After drive rush) 5HK,2LP,28,4,frame connect,-
+(After drive rush) 5HK,2MK,28,3,frame connect,-
+(After drive rush) 5HK,2MP,28,6,frame connect,-
+(After drive rush) 5HK,4MP,28,5,frame connect,-
+(After drive rush) 5HK,4MP~MP,28,3,frame connect,-
+(After drive rush) 5HK,5LK,28,3,frame connect,-
+(After drive rush) 5HK,5LP,28,4,frame connect,-
+(After drive rush) 5HK,5MK,28,3,frame connect,-
+(After drive rush) 5HK,6HK,28,38,frame connect,-
+(After drive rush) 5HK~HP,214PP~214HP,36,92,Special Cancel,-
+(After drive rush) 5HK~HP,214P~214HP,36,58,Special Cancel,-
+(After drive rush) 5HK~HP,214P~214LP/MP,36,-,Special Cancel,-
+(After drive rush) 5HK~HP,22P,36,44,Special Cancel,-
+(After drive rush) 5HK~HP,22PP,36,53,Special Cancel,-
+(After drive rush) 5HK~HP,236236K,36,23,Super Art Cancel,-
+(After drive rush) 5HK~HP,236236P,36,22,Super Art Cancel,-
+(After drive rush) 5HK~HP,236KK,36,66,Special Cancel,-
+(After drive rush) 5HK~HP,236LK,36,42,Special Cancel,-
+(After drive rush) 5HK~HP,236LP,36,38,Special Cancel,-
+(After drive rush) 5HK~HP,236MP,36,42,Special Cancel,-
+(After drive rush) 5HK~HP,236PP,36,56,Special Cancel,-
+(After drive rush) 5HK~HP,236[K],36,-,Special Cancel,-
+(After drive rush) 5HK~HP,MPMK or 66,36,-,Drive Rush Cancel,-
+(After drive rush) 5HP,214214P,28,-,Super Art Cancel,-
+(After drive rush) 5HP,214K,28,18,Special Cancel,-
+(After drive rush) 5HP,214KK,28,18,Special Cancel,-
+(After drive rush) 5HP,214PP~214HP,28,92,Special Cancel,-
+(After drive rush) 5HP,214P~214HP,28,58,Special Cancel,-
+(After drive rush) 5HP,214P~214LP/MP,28,-,Special Cancel,-
+(After drive rush) 5HP,22P,28,44,Special Cancel,-
+(After drive rush) 5HP,22PP,28,53,Special Cancel,-
+(After drive rush) 5HP,236236K,28,23,Super Art Cancel,-
+(After drive rush) 5HP,236236P,28,22,Super Art Cancel,-
+(After drive rush) 5HP,236HK,28,6,Special Cancel,-
+(After drive rush) 5HP,236HP,28,67,Special Cancel,-
+(After drive rush) 5HP,236KK,28,66,Special Cancel,-
+(After drive rush) 5HP,236LK,28,42,Special Cancel,-
+(After drive rush) 5HP,236LP,28,38,Special Cancel,-
+(After drive rush) 5HP,236MK,28,6,Special Cancel,-
+(After drive rush) 5HP,236MP,28,42,Special Cancel,-
+(After drive rush) 5HP,236PP,28,56,Special Cancel,-
+(After drive rush) 5HP,236[K],28,-,Special Cancel,-
+(After drive rush) 5HP,2LK,28,2,frame connect,-
+(After drive rush) 5HP,2LP,28,4,frame connect,-
+(After drive rush) 5HP,2MP,28,6,frame connect,-
+(After drive rush) 5HP,5LK,28,3,frame connect,-
+(After drive rush) 5HP,5LP,28,4,frame connect,-
+(After drive rush) 5HP,MPMK or 66,28,-,Drive Rush Cancel,-
+(After drive rush) 5LK,214PP~214HP,21,92,Special Cancel,-
+(After drive rush) 5LK,214P~214HP,21,58,Special Cancel,-
+(After drive rush) 5LK,214P~214LP/MP,21,-,Special Cancel,-
+(After drive rush) 5LK,22PP,21,53,Special Cancel,-
+(After drive rush) 5LK,236236K,21,23,Super Art Cancel,-
+(After drive rush) 5LK,236236P,21,22,Super Art Cancel,-
+(After drive rush) 5LK,236LP,21,38,Special Cancel,-
+(After drive rush) 5LK,236MP,21,42,Special Cancel,-
+(After drive rush) 5LK,236PP,21,56,Special Cancel,-
+(After drive rush) 5LK,236[K],21,-,Special Cancel,-
+(After drive rush) 5LK,2LK,21,2,frame connect,-
+(After drive rush) 5LK,2LP,21,4,frame connect,-
+(After drive rush) 5LK,2MP,21,6,frame connect,-
+(After drive rush) 5LK,5LK,21,3,frame connect,-
+(After drive rush) 5LK,5LP,21,4,frame connect,-
+(After drive rush) 5LK,MPMK or 66,21,-,Drive Rush Cancel,-
+(After drive rush) 5LP,214PP~214HP,22,92,Special Cancel,-
+(After drive rush) 5LP,214P~214HP,22,58,Special Cancel,-
+(After drive rush) 5LP,214P~214LP/MP,22,-,Special Cancel,-
+(After drive rush) 5LP,22PP,22,53,Special Cancel,-
+(After drive rush) 5LP,236236K,22,23,Super Art Cancel,-
+(After drive rush) 5LP,236236P,22,22,Super Art Cancel,-
+(After drive rush) 5LP,236LP,22,38,Special Cancel,-
+(After drive rush) 5LP,236MP,22,42,Special Cancel,-
+(After drive rush) 5LP,236PP,22,56,Special Cancel,-
+(After drive rush) 5LP,236[K],22,-,Special Cancel,-
+(After drive rush) 5LP,2LK,22,2,Chain Cancel,-
+(After drive rush) 5LP,2LP,22,4,Chain Cancel,-
+(After drive rush) 5LP,2MP,22,6,frame connect,-
+(After drive rush) 5LP,4MP,22,5,frame connect,-
+(After drive rush) 5LP,5LK,22,3,frame connect,-
+(After drive rush) 5LP,5LP,22,4,Chain Cancel,-
+(After drive rush) 5LP,5MK,22,3,frame connect,-
+(After drive rush) 5LP,MPMK or 66,22,-,Drive Rush Cancel,-
+(After drive rush) 5MK,214PP~214HP,24,92,Special Cancel,-
+(After drive rush) 5MK,214P~214HP,24,58,Special Cancel,-
+(After drive rush) 5MK,214P~214LP/MP,24,-,Special Cancel,-
+(After drive rush) 5MK,22P,24,44,Special Cancel,-
+(After drive rush) 5MK,22PP,24,53,Special Cancel,-
+(After drive rush) 5MK,236236K,24,23,Super Art Cancel,-
+(After drive rush) 5MK,236236P,24,22,Super Art Cancel,-
+(After drive rush) 5MK,236HK,24,6,Special Cancel,-
+(After drive rush) 5MK,236KK,24,66,Special Cancel,-
+(After drive rush) 5MK,236LK,24,42,Special Cancel,-
+(After drive rush) 5MK,236LP,24,38,Special Cancel,-
+(After drive rush) 5MK,236MK,24,6,Special Cancel,-
+(After drive rush) 5MK,236MP,24,42,Special Cancel,-
+(After drive rush) 5MK,236PP,24,56,Special Cancel,-
+(After drive rush) 5MK,236[K],24,-,Special Cancel,-
+(After drive rush) 5MK,2LK,24,2,frame connect,-
+(After drive rush) 5MK,2LP,24,4,frame connect,-
+(After drive rush) 5MK,2MP,24,6,frame connect,-
+(After drive rush) 5MK,5LK,24,3,frame connect,-
+(After drive rush) 5MK,5LP,24,4,frame connect,-
+(After drive rush) 5MK,MPMK or 66,24,-,Drive Rush Cancel,-
+(After drive rush) 6HK,214P,27,-,Special Cancel,-
+(After drive rush) 6HK,214PP,27,-,Special Cancel,-
+(After drive rush) 6HK,214PP~214HP,27,92,Special Cancel,-
+(After drive rush) 6HK,214P~214HP,27,58,Special Cancel,-
+(After drive rush) 6HK,214P~214LP/MP,27,-,Special Cancel,-
+(After drive rush) 6HK,22P,27,44,Special Cancel,-
+(After drive rush) 6HK,22PP,27,53,Special Cancel,-
+(After drive rush) 6HK,236236K,27,23,Super Art Cancel,-
+(After drive rush) 6HK,236236P,27,22,Super Art Cancel,-
+(After drive rush) 6HK,236HK,27,6,Special Cancel,-
+(After drive rush) 6HK,236HP,27,67,Special Cancel,board edge
+(After drive rush) 6HK,236KK,27,66,Special Cancel,-
+(After drive rush) 6HK,236LK,27,42,Special Cancel,-
+(After drive rush) 6HK,236MK,27,6,Special Cancel,-
+(After drive rush) 6HK,236MP,27,42,Special Cancel,-
+(After drive rush) 6HK,236PP,27,56,Special Cancel,-
+(After drive rush) 6HK,236[K],27,-,Special Cancel,-
+(After drive rush) 6HK,MPMK or 66,27,-,Drive Rush Cancel,-
+(After drive rush) 6HK-236HP,5HP,20,42,frame connect,board edge
+(After drive rush) 6HK-236MP,5HP,20,42,frame connect,board edge
+(After drive rush) 6MK,214P~214LP/MP,38,-,frame connect,-
+(After drive rush) 6MK,2LK,38,2,frame connect,-
+(After drive rush) 6MK,2LP,38,4,frame connect,-
+(After drive rush) 6MK,2MP,38,6,frame connect,-
+(After drive rush) 6MK,5LK,38,3,frame connect,-
+(After drive rush) 6MK,5LP,38,4,frame connect,-
+214P~214LP/MP,j.LP,5,8,frame connect,-
+214P~214LP/MP,j.HP,5,13,frame connect,-
+214P~214LP/MP,j.LK,5,5,frame connect,-
+214P~214LP/MP,j.MK,5,9,frame connect,-
+214P~214LP/MP,j.HK,5,15,frame connect,-
+22PP,214214P,20,-,Super Art Cancel,board edge
+22PP,214214P,20,-,frame connect,board edge
+22PP,22P,20,44,frame connect,-
+22PP,236236K,20,44,Super Art Cancel,-
+22PP,236236P,20,22,frame connect,board edge
+22PP,236LP,20,38,frame connect,board edge
+236HK,236236K,26,44,Super Art Cancel,in the board
+236HK,2LK,26,2,frame connect,-
+236HK,2LP,26,4,frame connect,-
+236HK,5LK,26,3,frame connect,-
+236HK,5LP,26,4,frame connect,-
+236HP,214214P,28,-,frame connect,-
+236HP,22P,28,44,frame connect,-
+236HP,22PP,28,53,frame connect,-
+236HP,236HK,28,6,frame connect,in the board
+236HP,236KK,28,66,frame connect,-
+236HP,236LK,28,42,frame connect,in the board
+236HP,236LP,28,38,frame connect,board edge
+236HP,236MK,28,6,frame connect,in the board
+236HP,236MP,28,42,frame connect,board edge
+236HP-236HK,22P,28,44,frame connect,in the board
+236HP-236HK,22PP,28,53,frame connect,in the board
+236HP-236MK,22P,28,44,frame connect,in the board
+236HP-236MK,22PP,28,53,frame connect,in the board
+236KK,214214P,22,-,Super Art Cancel,board edge
+236KK,22P,22,44,frame connect,-
+236KK,22PP,22,53,frame connect,-
+236KK,236236K,22,44,Super Art Cancel,-
+236KK,236236P,22,22,frame connect,-
+236KK,236HK,22,6,frame connect,board edge
+236KK,236LK,22,42,frame connect,board edge
+236KK,236LP,22,38,frame connect,board edge
+236KK,236MK,22,6,frame connect,board edge
+236KK,236MP,22,42,frame connect,board edge
+236LK,236236K,22,44,Super Art Cancel,-
+236LP,236236K,16,44,Super Art Cancel,-
+236MK,2LK,26,2,frame connect,-
+236MK,2LP,26,4,frame connect,-
+236MK,5LK,26,3,frame connect,-
+236MK,5LP,26,4,frame connect,-
+236MP,236236K,20,44,Super Art Cancel,-
+236PP,214214P,19,-,Super Art Cancel,in the board
+236PP,22P,19,44,frame connect,-
+236PP,22PP,19,53,frame connect,-
+236PP,236236K,19,44,Super Art Cancel,in the board
+236PP,236236P,19,22,frame connect,-
+236PP,236KK,19,66,frame connect,board edge
+236PP,236LK,19,42,frame connect,board edge
+236PP,236LP,19,38,frame connect,board edge
+2HP,214PP~214HP,9,92,Special Cancel,-
+2HP,214P~214HP,9,58,Special Cancel,-
+2HP,214P~214LP/MP,9,-,Special Cancel,-
+2HP,22P,9,44,Special Cancel,-
+2HP,22PP,9,53,Special Cancel,-
+2HP,236236K,9,23,Super Art Cancel,-
+2HP,236236P,9,22,Super Art Cancel,-
+2HP,236HK,9,6,Special Cancel,-
+2HP,236KK,9,66,Special Cancel,-
+2HP,236LK,9,42,Special Cancel,-
+2HP,236LP,9,38,Special Cancel,-
+2HP,236MK,9,6,Special Cancel,-
+2HP,236MP,9,42,Special Cancel,-
+2HP,236PP,9,56,Special Cancel,-
+2HP,236[K],9,-,Special Cancel,-
+2HP,MPMK or 66,9,-,Drive Rush Cancel,-
+2LK,2LK,6,2,Chain Cancel,-
+2LK,2LP,6,4,Chain Cancel,-
+2LK,5LP,6,4,Chain Cancel,-
+2LP,214P~214LP/MP,4,-,Special Cancel,-
+2LP,236236P,4,22,Super Art Cancel,-
+2LP,236LP,4,38,Special Cancel,-
+2LP,236[K],4,-,Special Cancel,-
+2LP,2LK,4,2,Chain Cancel,-
+2LP,2LP,4,4,Chain Cancel,-
+2LP,5LP,4,4,Chain Cancel,-
+2MP,214PP~214HP,7,92,Special Cancel,-
+2MP,214P~214HP,7,58,Special Cancel,-
+2MP,214P~214LP/MP,7,-,Special Cancel,-
+2MP,22PP,7,53,Special Cancel,-
+2MP,236236K,7,23,Super Art Cancel,-
+2MP,236236P,7,22,Super Art Cancel,-
+2MP,236LP,7,38,Special Cancel,-
+2MP,236MP,7,42,Special Cancel,-
+2MP,236PP,7,56,Special Cancel,-
+2MP,236[K],7,-,Special Cancel,-
+2MP,2LK,7,2,frame connect,-
+2MP,2LP,7,4,frame connect,-
+2MP,5LK,7,3,frame connect,-
+2MP,5LP,7,4,frame connect,-
+2MP,MPMK or 66,7,-,Drive Rush Cancel,-
+4MP,214PP~214HP,8,92,Special Cancel,-
+4MP,214P~214HP,8,58,Special Cancel,-
+4MP,214P~214LP/MP,8,-,Special Cancel,-
+4MP,22P,8,44,Special Cancel,-
+4MP,22PP,8,53,Special Cancel,-
+4MP,236236K,8,23,Super Art Cancel,-
+4MP,236236P,8,22,Super Art Cancel,-
+4MP,236KK,8,66,Special Cancel,-
+4MP,236LK,8,42,Special Cancel,-
+4MP,236LP,8,38,Special Cancel,-
+4MP,236MP,8,42,Special Cancel,-
+4MP,236PP,8,56,Special Cancel,-
+4MP,236[K],8,-,Special Cancel,-
+4MP,2LP,8,4,frame connect,-
+4MP,5LK,8,3,frame connect,-
+4MP,MPMK or 66,8,-,Drive Rush Cancel,-
+4MP~MP,214PP~214HP,10,92,Special Cancel,-
+4MP~MP,214P~214HP,10,58,Special Cancel,-
+4MP~MP,214P~214LP/MP,10,-,Special Cancel,-
+4MP~MP,22P,10,44,Special Cancel,-
+4MP~MP,22PP,10,53,Special Cancel,-
+4MP~MP,236236K,10,23,Super Art Cancel,-
+4MP~MP,236236P,10,22,Super Art Cancel,-
+4MP~MP,236KK,10,66,Special Cancel,-
+4MP~MP,236LK,10,42,Special Cancel,-
+4MP~MP,236LP,10,38,Special Cancel,-
+4MP~MP,236MP,10,42,Special Cancel,-
+4MP~MP,236PP,10,56,Special Cancel,-
+4MP~MP,236[K],10,-,Special Cancel,-
+4MP~MP,MPMK or 66,10,-,Drive Rush Cancel,-
+5HK,214P~214LP/MP,12,-,frame connect,-
+5HK,2LK,12,2,frame connect,-
+5HK,2LP,12,4,frame connect,-
+5HK,2MP,12,6,frame connect,-
+5HK,5LK,12,3,frame connect,-
+5HK,5LP,12,4,frame connect,-
+5HK~HP,214PP~214HP,20,92,Special Cancel,-
+5HK~HP,214P~214HP,20,58,Special Cancel,-
+5HK~HP,214P~214LP/MP,20,-,Special Cancel,-
+5HK~HP,22P,20,44,Special Cancel,-
+5HK~HP,22PP,20,53,Special Cancel,-
+5HK~HP,236236K,20,23,Super Art Cancel,-
+5HK~HP,236236P,20,22,Super Art Cancel,-
+5HK~HP,236KK,20,66,Special Cancel,-
+5HK~HP,236LK,20,42,Special Cancel,-
+5HK~HP,236LP,20,38,Special Cancel,-
+5HK~HP,236MP,20,42,Special Cancel,-
+5HK~HP,236PP,20,56,Special Cancel,-
+5HK~HP,236[K],20,-,Special Cancel,-
+5HK~HP,MPMK or 66,20,-,Drive Rush Cancel,-
+5HP,214PP~214HP,12,92,Special Cancel,-
+5HP,214P~214HP,12,58,Special Cancel,-
+5HP,214P~214LP/MP,12,-,Special Cancel,-
+5HP,22P,12,44,Special Cancel,-
+5HP,22PP,12,53,Special Cancel,-
+5HP,236236K,12,23,Super Art Cancel,-
+5HP,236236P,12,22,Super Art Cancel,-
+5HP,236HK,12,6,Special Cancel,-
+5HP,236KK,12,66,Special Cancel,-
+5HP,236LK,12,42,Special Cancel,-
+5HP,236LP,12,38,Special Cancel,-
+5HP,236MK,12,6,Special Cancel,-
+5HP,236MP,12,42,Special Cancel,-
+5HP,236PP,12,56,Special Cancel,-
+5HP,236[K],12,-,Special Cancel,-
+5HP,MPMK or 66,12,-,Drive Rush Cancel,-
+5LK,214P~214LP/MP,5,-,Special Cancel,-
+5LK,236236P,5,22,Super Art Cancel,-
+5LK,236LP,5,38,Special Cancel,-
+5LK,236[K],5,-,Special Cancel,-
+5LK,MPMK or 66,5,-,Drive Rush Cancel,-
+5LP,214P~214LP/MP,6,-,Special Cancel,-
+5LP,236236P,6,22,Super Art Cancel,-
+5LP,236LP,6,38,Special Cancel,-
+5LP,236[K],6,-,Special Cancel,-
+5LP,2LK,6,2,Chain Cancel,-
+5LP,2LP,6,4,Chain Cancel,-
+5LP,5LP,6,4,Chain Cancel,-
+5LP,MPMK or 66,6,-,Drive Rush Cancel,-
+5MK,214PP~214HP,8,92,Special Cancel,-
+5MK,214P~214HP,8,58,Special Cancel,-
+5MK,214P~214LP/MP,8,-,Special Cancel,-
+5MK,22P,8,44,Special Cancel,-
+5MK,22PP,8,53,Special Cancel,-
+5MK,236236K,8,23,Super Art Cancel,-
+5MK,236236P,8,22,Super Art Cancel,-
+5MK,236KK,8,66,Special Cancel,-
+5MK,236LK,8,42,Special Cancel,-
+5MK,236LP,8,38,Special Cancel,-
+5MK,236MP,8,42,Special Cancel,-
+5MK,236PP,8,56,Special Cancel,-
+5MK,236[K],8,-,Special Cancel,-
+5MK,MPMK or 66,8,-,Drive Rush Cancel,-
+6HK,214P,11,-,Special Cancel,-
+6HK,214PP,11,-,Special Cancel,-
+6HK,214PP~214HP,11,92,Special Cancel,-
+6HK,214P~214HP,11,58,Special Cancel,-
+6HK,214P~214LP/MP,11,-,Special Cancel,-
+6HK,22P,11,44,Special Cancel,-
+6HK,22PP,11,53,Special Cancel,-
+6HK,236236K,11,23,Super Art Cancel,-
+6HK,236236P,11,22,Super Art Cancel,-
+6HK,236HK,11,6,Special Cancel,-
+6HK,236HP,11,67,Special Cancel,board edge
+6HK,236KK,11,66,Special Cancel,-
+6HK,236LK,11,42,Special Cancel,-
+6HK,236MK,11,6,Special Cancel,-
+6HK,236MP,11,42,Special Cancel,-
+6HK,236PP,11,56,Special Cancel,-
+6HK,236[K],11,-,Special Cancel,-
+6HK,MPMK or 66,11,-,Drive Rush Cancel,-
+6HK-236HP,5HP,11,42,frame connect,board edge
+6HK-236MP,5HP,11,42,frame connect,board edge
+j.HK,214P~214LP/MP,33,-,frame connect,-
+j.HK,236236P,33,22,frame connect,-
+j.HK,2HP,33,1,frame connect,-
+j.HK,2LK,33,2,frame connect,-
+j.HK,2LP,33,4,frame connect,-
+j.HK,2MK,33,3,frame connect,-
+j.HK,2MP,33,6,frame connect,-
+j.HK,4MP,33,5,frame connect,-
+j.HK,5LK,33,3,frame connect,-
+j.HK,5LP,33,4,frame connect,-
+j.HK,5MK,33,3,frame connect,-
+j.HK,j.LK,33,4,frame connect,-
+j.HP,214P~214LP/MP,36,-,frame connect,-
+j.HP,236236P,36,22,frame connect,-
+j.HP,2HP,36,1,frame connect,-
+j.HP,2LK,36,2,frame connect,-
+j.HP,2LP,36,4,frame connect,-
+j.HP,2MK,36,3,frame connect,-
+j.HP,2MP,36,6,frame connect,-
+j.HP,4MP,36,5,frame connect,-
+j.HP,5LK,36,3,frame connect,-
+j.HP,5LP,36,4,frame connect,-
+j.HP,5MK,36,3,frame connect,-
+j.LK,2LP,30,4,frame connect,-
+j.LP,214P~214LP/MP,34,-,frame connect,-
+j.LP,236236P,34,22,frame connect,-
+j.LP,2LK,34,2,frame connect,-
+j.LP,2LP,34,4,frame connect,-
+j.LP,2MP,34,6,frame connect,-
+j.LP,4MP,34,5,frame connect,-
+j.LP,5LK,34,3,frame connect,-
+j.LP,5LP,34,4,frame connect,-
+j.LP,5MK,34,3,frame connect,-
+j.MK,214P~214LP/MP,35,-,frame connect,-
+j.MK,236236P,35,22,frame connect,-
+j.MK,2HP,35,1,frame connect,-
+j.MK,2LK,35,2,frame connect,-
+j.MK,2LP,35,4,frame connect,-
+j.MK,2MK,35,3,frame connect,-
+j.MK,2MP,35,6,frame connect,-
+j.MK,4MP,35,5,frame connect,-
+j.MK,5LK,35,3,frame connect,-
+j.MK,5LP,35,4,frame connect,-
+j.MK,5MK,35,3,frame connect,-
+j.MP,214P~214LP/MP,40,-,frame connect,-
+j.MP,236236P,40,22,frame connect,-
+j.MP,2HK,40,27,frame connect,-
+j.MP,2HP,40,1,frame connect,-
+j.MP,2LK,40,2,frame connect,-
+j.MP,2LP,40,4,frame connect,-
+j.MP,2MK,40,3,frame connect,-
+j.MP,2MP,40,6,frame connect,-
+j.MP,4MP,40,5,frame connect,-
+j.MP,4MP~MP,40,3,frame connect,-
+j.MP,5HK,40,7,frame connect,-
+j.MP,5HP,40,3,frame connect,-
+j.MP,5LK,40,3,frame connect,-
+j.MP,5LP,40,4,frame connect,-
+j.MP,5MK,40,3,frame connect,-
+j.MP,5MP,40,1,frame connect,-
+j.MP,6HK,40,38,frame connect,-

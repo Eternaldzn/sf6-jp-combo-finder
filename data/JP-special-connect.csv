@@ -1,0 +1,71 @@
+From,To,startup,Hit Adv,Conditions,Position
+22PP,214214P,20,-,Super Art Cancel,board edge
+22PP,214214P,20,-,frame connect,board edge
+22PP,22P,20,44,frame connect,-
+22PP,236236K,20,44,Super Art Cancel,-
+22PP,236236P,20,22,frame connect,board edge
+22PP,236LP,20,38,frame connect,board edge
+236HK,236236K,26,44,Super Art Cancel,in the board
+236HK,2LK,26,2,frame connect,-
+236HK,2LP,26,4,frame connect,-
+236HK,5LK,26,3,frame connect,-
+236HK,5LP,26,4,frame connect,-
+236HP,214214P,28,-,frame connect,-
+236HP,22P,28,44,frame connect,-
+236HP,22PP,28,53,frame connect,-
+236HP,236HK,28,6,frame connect,in the board
+236HP,236KK,28,66,frame connect,-
+236HP,236LK,28,42,frame connect,in the board
+236HP,236LP,28,38,frame connect,board edge
+236HP,236MK,28,6,frame connect,in the board
+236HP,236MP,28,42,frame connect,board edge
+236HP-236MK,22P,28,44,frame connect,in the board
+236HP-236MK,22PP,28,53,frame connect,in the board
+236HP-236HK,22P,28,44,frame connect,in the board
+236HP-236HK,22PP,28,53,frame connect,in the board
+236KK,214214P,22,-,Super Art Cancel,board edge
+236KK,22P,22,44,frame connect,-
+236KK,22PP,22,53,frame connect,-
+236KK,236236K,22,44,Super Art Cancel,-
+236KK,236236P,22,22,frame connect,-
+236KK,236HK,22,6,frame connect,board edge
+236KK,236LK,22,42,frame connect,board edge
+236KK,236LP,22,38,frame connect,board edge
+236KK,236MK,22,6,frame connect,board edge
+236KK,236MP,22,42,frame connect,board edge
+236LK,236236K,22,44,Super Art Cancel,-
+236LP,236236K,16,44,Super Art Cancel,-
+236MP,236236K,20,44,Super Art Cancel,-
+236PP,214214P,19,-,Super Art Cancel,in the board
+236PP,22P,19,44,frame connect,-
+236PP,22PP,19,53,frame connect,-
+236PP,236236K,19,44,Super Art Cancel,in the board
+236PP,236236P,19,22,frame connect,-
+236PP,236KK,19,66,frame connect,board edge
+236PP,236LK,19,42,frame connect,board edge
+236PP,236LP,19,38,frame connect,board edge
+236MK,2LK,26,2,frame connect,-
+236MK,2LP,26,4,frame connect,-
+236MK,5LK,26,3,frame connect,-
+236MK,5LP,26,4,frame connect,-
+(After drive rush) 5MP,2LP,28,4,frame connect,cant connect
+(After drive rush) 5MP,5LK,28,3,frame connect,cant connect
+(After drive rush) 6HK,236HP,27,67,Special Cancel,board edge
+6HK,236HP,11,67,Special Cancel,board edge
+6HK-236MP,5HP,11,42,frame connect,board edge
+6HK-236HP,5HP,11,42,frame connect,board edge
+(After drive rush) 6HK-236MP,5HP,20,42,frame connect,board edge
+(After drive rush) 6HK-236HP,5HP,20,42,frame connect,board edge
+214P~214LP/MP,j.LP,5,8,frame connect,-
+214P~214LP/MP,j.HP,5,13,frame connect,-
+214P~214LP/MP,j.LK,5,5,frame connect,-
+214P~214LP/MP,j.MK,5,9,frame connect,-
+214P~214LP/MP,j.HK,5,15,frame connect,-
+2LK,214P~214HP,6,KD +58(+60),Special Cancel,-
+2LK,214PP~214HP,6,KD +92,Special Cancel,-
+5MP,214P~214HP,12,KD +58(+60),Special Cancel,-
+5MP,214PP~214HP,12,KD +92,Special Cancel,-
+2MK,214P~214HP,9,KD +58(+60),Special Cancel,-
+2MK,214PP~214HP,9,KD +92,Special Cancel,-
+5HK,214P~214HP,12,KD +58(+60),Special Cancel,-
+5HK,214PP~214HP,12,KD +92,Special Cancel,-
